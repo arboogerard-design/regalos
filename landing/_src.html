@@ -1,0 +1,43 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>LANDING</title></head><body><main><h1>LANDING</h1>
+<p>Cómo se hace una landing como la mía: te quitas la capucha al bajar, el neón se apaga con un glitch y unos punteros montan la página delante de ti. Son 6 pasos y cada uno lleva su prompt. Cambias la foto y los textos por los tuyos.</p>
+<p><a href="https://arboogerard-design.github.io/gerardleon/">Ver la landing funcionando</a></p>
+<h2>Lo que necesitas</h2>
+<ul>
+<li>Claude Code (o tu IA de código) en una carpeta vacía.</li>
+<li>Gemini, para la foto y el vídeo (Veo).</li>
+<li>Una foto tuya de frente, con buena luz.</li>
+<li>Una cuenta de GitHub, para publicarla gratis.</li>
+</ul>
+<h2>Paso 1 · La foto con capucha</h2>
+<p>En Gemini, sube tu foto y pega esto:</p>
+<blockquote><p>Usa a la persona de mi foto, con su misma cara y su misma complexión. Retrato de estudio, de frente, de cintura para arriba, con una sudadera negra con la capucha puesta y la cara en sombra total, sin que se vea. Fondo negro con humo rosa y burdeos detrás y un contraluz rosa en el borde de la capucha. Formato 16:9, fotografía realista, nada de ilustración.</p></blockquote>
+<p>Haz la misma foto en 4:5 para el móvil. Pide también la versión «con la capucha bajada y la cara visible»: es el último fotograma del vídeo.</p>
+<h2>Paso 2 · El vídeo de quitarse la capucha</h2>
+<p>En Gemini (Veo), con la foto de la capucha bajada:</p>
+<blockquote><p>Vídeo de 4 segundos con la cámara fija. La persona, con la cara visible, se pone la capucha despacio con las dos manos hasta que la cara queda en sombra. Se mueve de forma natural, sin cortes. Mismo fondo, misma luz y misma ropa.</p></blockquote>
+<p>Es más fácil que salga bien poniéndose la capucha. Después le das la vuelta al vídeo y parece que te la quitas. Dale este prompt a Claude Code:</p>
+<pre><code>Tengo video.mp4. Con ffmpeg, invierte el vídeo (que empiece con la capucha puesta y acabe con la cara), quítale el audio y exporta dos versiones con TODOS los fotogramas clave (-g 1) para que se pueda mover con el scroll sin tirones: heroV_d.mp4 a 1600x900 y heroV_m.mp4 a 1080x1350, recortado por el centro.</code></pre>
+<h2>Paso 3 · El vídeo que avanza con el scroll</h2>
+<pre><code>Haz un index.html con una portada a pantalla completa: mi nombre a la izquierda, en letra grande y condensada, y a la derecha el vídeo heroV_d.mp4 (en el móvil, heroV_m.mp4 arriba).
+- El vídeo NO se reproduce solo: avanza con el scroll. Al bajar el 40 % de la pantalla (en el ordenador, el 70 % de la portada), llega a su último fotograma.
+- Carga el vídeo con fetch como blob (URL.createObjectURL) para que se pueda adelantar en cualquier servidor.
+- No saltes directamente al fotograma del scroll: un bucle con requestAnimationFrame lo persigue de forma suave (como mucho 1,8x la velocidad normal y 3,2x si va muy atrasado) y espera mientras el vídeo está en «seeking». Nada de saltos de golpe.
+- Con "reducir movimiento" activado, enseña directamente el último fotograma.</code></pre>
+<h2>Paso 4 · El neón con glitch</h2>
+<p>Pídele a Gemini los ojos, la boca y el logo en neón sobre fondo transparente, cada uno en su capa PNG. Después, a Claude Code:</p>
+<pre><code>Encima de la foto de la capucha, pon las capas neon_ojos.png, neon_boca.png y neon_logo.png, alineadas con la foto.
+- En reposo, cada 3-4 s hacen un glitch corto: corte horizontal con clip-path, separación RGB con drop-shadow cian y rojo, y parpadeo. El logo solo parpadea, sin moverse.
+- Al empezar a bajar, el neón se apaga con un glitch de 0,3 s y entonces entra el vídeo del paso 3.
+- Respeta "reducir movimiento".</code></pre>
+<h2>Paso 5 · Los punteros que montan la página</h2>
+<pre><code>Debajo de la portada, cada sección aparece «montada» por punteros con nombre (como cursores de Figma): Textos, Diseño, Fotos y Revisión. Al entrar la sección en pantalla, cada puntero vuela hasta su bloque, hace clic y el bloque aparece (opacidad y 12 px hacia arriba, 600 ms con ease-out). Un IntersectionObserver lanza cada sección una sola vez, y a los 1,3 s se enseña lo que quede por si el usuario baja rápido. En el móvil, los punteros van más pequeños.</code></pre>
+<h2>Paso 6 · Publicarla gratis</h2>
+<pre><code>Sube esta carpeta a un repositorio nuevo de GitHub y actívale GitHub Pages en la rama main. Añade ?v=1 a los enlaces de estilo.css y app.js, y súbelo a ?v=2, ?v=3… cada vez que cambies algo, para que el navegador no enseñe la versión vieja. Comprueba que la dirección responde 200 y mírala en el móvil.</code></pre>
+<h2>Antes de darla por buena</h2>
+<ul>
+<li>[ ] En el móvil, el vídeo avanza con el dedo sin tirones.</li>
+<li>[ ] La cara no desaparece al bajar.</li>
+<li>[ ] El logo no sale doble en el glitch.</li>
+<li>[ ] Se lee bien el texto encima del vídeo.</li>
+</ul>
+<p class="pie">Regalo de @gerardleon.ai</p></main></body></html>
