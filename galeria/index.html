@@ -1,4 +1,5 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>GALERIA · prompt</title><style>:root{--bg:#0d0d0f;--tx:#ececec;--mu:#9a9aa2;--ac:#ff5a1f;--card:#17171b}body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}main{max-width:720px;margin:auto;padding:40px 16px 80px}h1{font-size:30px;line-height:1.2}h2{font-size:21px;margin-top:36px}a{color:var(--ac)}pre{background:var(--card);border:1px solid #2a2a30;border-radius:12px;padding:16px;white-space:pre-wrap;font-size:14.5px;position:relative}code{font-family:ui-monospace,Consolas,monospace}button.cp{position:absolute;top:8px;right:8px;background:var(--ac);color:#fff;border:0;border-radius:8px;padding:6px 10px;font-weight:600;cursor:pointer}.pie{color:var(--mu);font-size:14px;margin-top:48px;border-top:1px solid #2a2a30;padding-top:16px}</style></head><body><main><h1>GALERIA · el prompt de la web 3D</h1>
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="noindex" name="robots"/><title>El prompt de la web 3D · regalo de @gerardleon.ai</title><link as="font" crossorigin="" href="../_marca/fonts/archivo-var.woff2" rel="preload" type="font/woff2"/><link href="../_marca/marca.css?v=3" rel="stylesheet"/><meta content="Prompt y pasos para la galería circular en 3D." name="description"/><meta content="website" property="og:type"/><meta content="https://arboogerard-design.github.io/regalos/galeria/" property="og:url"/><meta content="El prompt de la web 3D" property="og:title"/><meta content="Prompt y pasos para la galería circular en 3D. Regalo de @gerardleon.ai" property="og:description"/><meta content="https://arboogerard-design.github.io/regalos/og/galeria.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/><meta content="#0C0708" name="theme-color"/><link href="../_marca/avatar.webp" rel="icon" type="image/webp"/></head><body><main><div class="rg-top"><img alt="" src="../_marca/avatar.webp"/><b>@gerardleon.ai</b><span>Regalo · GALERIA</span></div><div class="rg-hero"><h1>El prompt de la <span class="r">web 3D</span></h1><div class="foto"><img alt="Gerard León" src="../_marca/gerard.webp"/></div></div>
 <p>Probado el 23-nov-2026: con este método salió https://arboogerard-design.github.io/clipeya-web-v4/
 Herramientas: Claude Code + three.js (r160, por CDN) + la skill hallmark (github.com/Nutlope/hallmark, MIT) para que no parezca plantilla.</p>
 <h2>Prompt (pegar en Claude Code, dentro de una carpeta con tus capturas en /obras)</h2>
@@ -10,9 +11,9 @@ ESCENA
 - Fondo casi negro, niebla, un brillo radial de color de acento en el suelo, una línea de anillo y polvo de puntos.
 
 CÁMARA CON EL SCROLL
-- Cada &lt;section data-vista=&quot;...&quot;&gt; es un plano.
-- &quot;arriba&quot;: vista desde fuera, girando despacio.
-- &quot;obra:id&quot;: dentro del anillo, delante de ese panel.
+- Cada &lt;section data-vista="..."&gt; es un plano.
+- "arriba": vista desde fuera, girando despacio.
+- "obra:id": dentro del anillo, delante de ese panel.
 - En ordenador, el panel queda al 68 % del ancho (gira la vista atan(0,36·tanV·aspecto)) y el texto a la izquierda; en móvil, el panel arriba y el texto debajo.
 - Entre plano y plano: interpolación con easeInOutCubic, una pausa al principio y al final de cada tramo, y lerp amortiguado (1-exp(-dt·3,2)).
 - El panel enfocado a brillo 1; el resto, apagado.
@@ -27,4 +28,4 @@ Aplica la skill hallmark: tokens en :root, sin transition: all, :focus-visible, 
 
 PRUEBA
 Capturas a 390 y 1440 con Playwright (Chrome con --use-angle=swiftshader). Cero errores de consola, cero scroll lateral y cero imágenes rotas.
-</code></pre><p class="pie">Regalo de <a href="https://instagram.com/gerardleon.ai">@gerardleon.ai</a></p></main><script>document.querySelectorAll('pre').forEach(p=>{const b=document.createElement('button');b.className='cp';b.textContent='Copiar';b.onclick=()=>{navigator.clipboard.writeText(p.innerText.replace(/^Copiar/,'').replace(/Copiar$/,'').trim());b.textContent='Copiado';setTimeout(()=>b.textContent='Copiar',1500)};p.appendChild(b)})</script></body></html>
+</code></pre><div class="rg-sigue"><p><b>¿Te ha servido?</b>Sígueme: cada semana enseño a montar con IA algo que le quita faena a tu negocio.</p><a href="https://www.instagram.com/gerardleon.ai/">Seguir a @gerardleon.ai</a></div></main><script>document.querySelectorAll('pre').forEach(p=>{const b=document.createElement('button');b.className='cp';b.textContent='Copiar';b.onclick=()=>{navigator.clipboard.writeText(p.innerText.replace(/^Copiar/,'').replace(/Copiar$/,'').trim());b.textContent='Copiado';setTimeout(()=>b.textContent='Copiar',1500)};p.appendChild(b)})</script></body></html>
