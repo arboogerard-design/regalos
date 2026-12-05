@@ -1,0 +1,77 @@
+Los plugins oficiales de Claude Code (regalo del «comenta OFICIAL»).
+Fuente: el catálogo oficial «claude-plugins-official», fichero del 3-dic-2026. Trae 316 plugins; 41 los firma Anthropic y van primero, explicados; los otros 275 van al final, por nombre. Qué hace cada uno: sacado de su descripción en el catálogo. No los hemos probado todos.
+
+Cómo se instala cualquiera (dentro de Claude Code):
+/plugin install NOMBRE@claude-plugins-official
+
+EMPIEZA POR ESTOS
+ 1. claude-code-setup: mira tu proyecto y te recomienda qué automatizaciones montar (hooks, skills, servidores MCP y subagentes). Solo lee: no crea ni cambia nada.
+ 2. claude-md-management: mantiene y mejora tu CLAUDE.md: revisa su calidad, guarda lo aprendido en la sesión y tiene la memoria del proyecto al día.
+ 3. hookify: crea hooks a medida para frenar lo que no quieres que haga, a partir de la conversación o de lo que le digas. Las reglas son ficheros de texto.
+ 4. skill-creator: crea skills nuevas, mejora las que tienes y mide cómo rinden.
+ 5. session-report: informe en HTML de lo que gastas: tokens, caché, subagentes, skills y los mensajes más caros.
+ 6. receipts: informe personal de lo que has entregado con Claude Code y a qué proyecto fue cada parte del uso.
+ 7. project-artifact: página viva del estado de un proyecto (resumen, pasos y lo siguiente), para compartir.
+
+PARA QUE EL TRABAJO SALGA MEJOR
+ 8. frontend-design: interfaces con diseño cuidado, lejos de la estética genérica de IA.
+ 9. playground: páginas HTML interactivas de un solo fichero, con controles y vista previa.
+10. feature-dev: flujo completo para hacer una función nueva: explorar el código, diseñar y revisar.
+11. ralph-loop: Claude repite la misma tarea viendo su trabajo anterior hasta acabarla.
+12. code-simplifier: agente que simplifica y ordena el código recién tocado sin cambiar lo que hace.
+13. code-modernization: moderniza código antiguo paso a paso: diagnóstico, mapa, reglas de negocio y un plan que apruebas tú.
+14. champion-kit: para quien impulsa Claude Code en su empresa: hackatones, horas de consulta e informe de madurez.
+
+REVISIÓN Y SEGURIDAD
+15. code-review: revisión automática de pull requests con varios agentes y filtro de falsos positivos.
+16. pr-review-toolkit: agentes de revisión por tema: comentarios, pruebas, errores, tipos y calidad.
+17. commit-commands: comandos para commit, push y abrir el pull request.
+18. security-guidance: revisión de seguridad del código que escribe Claude: avisos al editar y revisión de cada cambio.
+19. claude-security: un equipo de agentes busca fallos explotables en tu código y pone a prueba cada hallazgo.
+
+PARA CONSTRUIR TUS PROPIAS PIEZAS
+20. plugin-dev: todo para crear plugins de Claude Code (7 skills: hooks, MCP, comandos, agentes).
+21. mcp-server-dev: skills para diseñar y construir servidores MCP.
+22. mcp-tunnels: conecta Claude a un servidor MCP privado por un túnel de Anthropic.
+23. agent-sdk-dev: kit para trabajar con el Claude Agent SDK.
+24. theme-examples: plugin de ejemplo para copiar: fondos animados detrás del chat en la app de escritorio.
+
+FORMA DE EXPLICAR
+25. explanatory-output-style: añade explicaciones de por qué hace cada cosa.
+26. learning-output-style: modo aprender: te pide a ti escribir las partes que importan.
+
+LENGUAJES (uno por lenguaje; le dan a Claude la lectura fina del código)
+27. typescript-lsp (TypeScript y JavaScript) · 28. pyright-lsp (Python) · 29. gopls-lsp (Go) · 30. rust-analyzer-lsp (Rust) · 31. jdtls-lsp (Java) · 32. kotlin-lsp (Kotlin) · 33. csharp-lsp (C#) · 34. php-lsp (PHP) · 35. ruby-lsp (Ruby) · 36. swift-lsp (Swift) · 37. clangd-lsp (C y C++) · 38. lua-lsp (Lua)
+
+MUY ESPECÍFICOS
+39. math-olympiad: problemas de matemáticas de competición, con verificadores que atacan la demostración.
+40. math-proof: dos skills para problemas difíciles que acaban en una demostración escrita.
+41. cwc-makers: pone en marcha un Cardputer del programa Code with Claude Makers.
+
+LOS OTROS 275 DEL CATÁLOGO (no llevan la firma de Anthropic; se instalan igual, con su nombre). Solo el nombre, por categoría del catálogo:
+
+Desarrollo (101): agentforce-adlc, amd-skills, apollo-skills, appwrite, astronomer-data-agents, atomic-agents, aws-agents, aws-agents-for-devsecops, aws-amplify, aws-core, aws-data-analytics, aws-serverless, aws-startup-advisor, base44, boltz, buildkite, catalyst-by-zoho, cds-mcp, chrome-devtools-mcp, circle-skills, ckeditor, codspeed, confidence, context7, data, data-agent-kit, datarobot-agent-skills, deepeval, dominodatalab, expo, fakechat, firecrawl, forge-skills, gitkraken, greptile, huggingface-skills, idmp-plugin, laravel-boost, liquid-lsp, liquid-skills, lovable, lumen, mattpocock-skills, mcp-apps, mercadopago, mergify, microsoft-docs, migration-to-aws, mintlify, modern-web-guidance, netlify-skills, netsuite-suitecloud, nvidia-skills, oracle-ai-data-platform-workbench-databricks-migrator, oracle-ai-data-platform-workbench-engineer-agent, oracle-ai-data-platform-workbench-spark-connectors, outputai, paypal, pixeltable, postman, preset-cli-skills, pydantic-ai, qodo, qodo-standards, qt-development-skills, quarkus-agent, rc, resend, revenuecat, rill, sagemaker-ai, salesforce-development, sanity, sap-cds-mcp, sap-mdk-server, sap-ux-fiori-tools, scandit-sdk, serena, servicenow-sdk, setup-agent-analytics, setup-mcp-agent-analytics, shopify-ai-toolkit, snowflake-cortex-code, sourcegraph, streaming-skills-plugin, stripe, sumup, superpowers, tavily, teamcity-cli, terraform, togetherai-skills, twilio-developer-kit, ui5, ui5-modernization, ui5-typescript-conversion, unity, unreal-engine-skills-for-claude-code, wix, xcode, zoom-plugin
+
+Productividad (58): activecampaign, airtable, airwallex-agentos, amazon-selling-partner, apollo, asana, atlassian, atlassian-twg-cli, blackrock-advisor-center-plugin, box, carbone-skill, carta-cap-table, carta-crm, carta-investors, chronograph-gp, chronograph-lp, circleback, clay, coderabbit, desktop-commander, discord, dropbox, exa, gc-ai, github, gitlab, govtribe, hubspot-sales, hunter, imessage, intercom, intuit-quickbooks, leadfeeder, legalzoom, linear, linq-alpha, lusha, monday-crm, netsuite-ai-companion, netsuite-finance-analyst, notion, pendo-analytics, pendo-guides, pendo-orchestrate, pigment, save-to-spotify, shippo, slack, spotify-ads-api, telegram, vanguard-advisor-tools, vibe-prospecting, windsor-ai, wingspan, youdotcom-agent-skills, zapier, zocks-advisor, zoominfo
+
+Bases de datos (38): aiven, alloydb, alloydb-omni, altimate-code, azure-cosmos-db-assistant, azure-sql-developer, bigdata-com, bigquery-data-analytics, clickhouse, clickhouse-best-practices, cloud-sql-mysql, cloud-sql-postgresql, cloud-sql-sqlserver, cockroachdb, databases-on-aws, databricks, datahub-skills, dataproc, dataverse, duckdb-skills, firebase, firestore-native, informatica-for-claude-platform, knowledge-catalog, looker, mongodb, mongodb-atlas, neon, oracledb, pinecone, planetscale, qdrant-skills, redis-development, sap-hana-cli, spanner, supabase, vsql-extension-builder, zilliz
+
+Monitorización (22): amplitude, dash0, datadog, dynatrace, fullstory, grafana-assistant, grafana-cloud-mcp, grafana-mcp, honeycomb, incident-io, langfuse, langfuse-observability, logfire, logrocket, mlflow, newrelic, noibu, pagerduty, posthog, rootly, sentry, sentry-cli
+
+Seguridad (16): 42crunch-api-security-testing, auth0, crowdsec, crowdstrike-falcon-foundry, crowdstrike-falcon-fusion, duende-skills, jfrog, semgrep, sonarqube, sonatype-guide, stackhawk-api, stackhawk-hawkscan, vanta, vanta-mcp-plugin, workos, zscaler
+
+Sin categoría en el catálogo (14): ai-plugins, aikido, atlan, brightdata-plugin, build-with-wordpress, cloudinary, data-engineering, fastly-agent-toolkit, fiftyone, nightvision, nimble, postiz, prisma, remember
+
+Despliegue (9): azure, cloudflare, deploy-on-aws, google-cloud-storage, hostinger, railway, render, valtown, vercel
+
+Diseño (8): adobe-for-creativity, canva, figma, hyperframes, miro, runway-api, superdesign, ui-theme-designer
+
+Automatización (3): browser-use, synthflow, zyte-web-data
+
+Mapas y ubicación (2): amazon-location-service, mapbox
+
+Pruebas (2): growthbook, playwright
+
+Migración (1): aws-transform
+
+Aprender (1): learn-with-coursera
