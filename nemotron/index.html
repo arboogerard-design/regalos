@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="noindex" name="robots"/><title>Nemotron 3 Ultra gratis en OpenCode · regalo de @gerardleon.ai</title><link as="font" crossorigin="" href="../_marca/fonts/archivo-var.woff2" rel="preload" type="font/woff2"/><link href="../_marca/marca.css?v=3" rel="stylesheet"/><meta content="Qué hace cada una y cómo se instala en un minuto. Gratis y sin API key." name="description"/><meta content="website" property="og:type"/><meta content="https://arboogerard-design.github.io/regalos/equipo/" property="og:url"/><meta content="13 skills de Instagram dentro de Claude" property="og:title"/><meta content="Qué hace cada una y cómo se instala en un minuto. Gratis y sin API key. Regalo de @gerardleon.ai" property="og:description"/><meta content="https://arboogerard-design.github.io/regalos/og/equipo.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/><meta content="#0C0708" name="theme-color"/><link href="../_marca/avatar.webp" rel="icon" type="image/webp"/></head><body><main><div class="rg-top"><img alt="" src="../_marca/avatar.webp"/><b>@gerardleon.ai</b><span>Regalo · GUIA</span></div><div class="rg-hero"><h1>Nemotron 3 Ultra <span class="r">gratis en OpenCode</span></h1><div class="foto"><img alt="Gerard León" src="../_marca/gerard.webp"/></div></div><p>Qué vas a tener al final: OpenCode (un agente de programación en tu terminal) funcionando con Nemotron 3 Ultra, el modelo abierto de NVIDIA, usando una clave de la API de build.nvidia.com.</p>
+<p>Datos del modelo (comprobados el 8-dic-2026 en la ficha de NVIDIA):
+- Modelo abierto de NVIDIA, tipo MoE: 550B de parámetros en total y 55B activos por token.
+- Contexto de hasta 1M de tokens.
+- Los pesos están en Hugging Face, en la organización <code>nvidia</code>.
+- Fuente: https://research.nvidia.com/labs/nemotron/Nemotron-3-Ultra/</p>
+<p>Lo que NO está comprobado (no te lo prometo): el límite exacto de la API gratis. Las guías de la comunidad hablan de unas 40 peticiones por minuto, pero NVIDIA no lo publica en la ficha. Mira el tuyo arriba a la derecha en build.nvidia.com cuando entres. Es para probar y construir tus cosas; las condiciones las pone NVIDIA y pueden cambiar.</p>
+<hr />
+<h2>Paso 1 · Saca tu clave de la API</h2>
+<ol>
+<li>Entra en https://build.nvidia.com e inicia sesión con una cuenta de NVIDIA (si no la tienes, créala; puede pedirte verificar el teléfono).</li>
+<li>Abre la página del modelo: https://build.nvidia.com/nvidia/nemotron-3-ultra-550b-a55b</li>
+<li>Pulsa el botón para generar la clave de la API ("Get API Key" / "Generate API Key").</li>
+<li>Copia la clave. Empieza por <code>nvapi-</code>.</li>
+<li>Guárdala en un sitio privado. No la pegues en chats, capturas ni repositorios: quien la tenga gasta tu cuota.</li>
+</ol>
+<p>El nombre del modelo para la API es exactamente: <code>nvidia/nemotron-3-ultra-550b-a55b</code> (lo leí hoy en https://integrate.api.nvidia.com/v1/models).</p>
+<h2>Paso 2 · Instala OpenCode</h2>
+<p>Abre una terminal (en Windows, Git Bash o WSL) y pega el comando oficial de https://opencode.ai :</p>
+<pre><code>curl -fsSL https://opencode.ai/v2/install | bash
+</code></pre>
+<p>Cierra y vuelve a abrir la terminal, y escribe <code>opencode</code> para comprobar que arranca. Si tu sistema prefiere npm o brew, las otras formas de instalarlo están en la misma web.</p>
+<h2>Paso 3 · Conecta la API y elige Nemotron 3 Ultra</h2>
+<p>OpenCode no trae NVIDIA en su lista, así que se añade como proveedor compatible con OpenAI (así lo explica opencode.ai/docs/providers).</p>
+<ol>
+<li>Guarda tu clave en una variable de entorno (cambia la clave por la tuya):</li>
+<li>macOS / Linux / Git Bash: <code>export NVIDIA_API_KEY="nvapi-..."</code></li>
+<li>Crea o edita el fichero <code>opencode.json</code> en la carpeta de tu proyecto con esto:</li>
+</ol>
+<pre><code class="language-json">{
+  &quot;$schema&quot;: &quot;https://opencode.ai/config.json&quot;,
+  &quot;providers&quot;: {
+    &quot;nvidia&quot;: {
+      &quot;name&quot;: &quot;NVIDIA&quot;,
+      &quot;env&quot;: [&quot;NVIDIA_API_KEY&quot;],
+      &quot;package&quot;: &quot;@opencode/ai/providers/openai-compatible&quot;,
+      &quot;settings&quot;: {
+        &quot;baseURL&quot;: &quot;https://integrate.api.nvidia.com/v1&quot;,
+        &quot;models&quot;: {
+          &quot;nvidia/nemotron-3-ultra-550b-a55b&quot;: { &quot;name&quot;: &quot;Nemotron 3 Ultra&quot; }
+        }
+      }
+    }
+  }
+}
+</code></pre>
+<ol>
+<li>Abre <code>opencode</code> en esa carpeta, escribe <code>/models</code> y elige <strong>Nemotron 3 Ultra</strong>.</li>
+</ol>
+<p>Ojo: el formato del <code>opencode.json</code> es el que enseña opencode.ai/docs/providers el 8-dic-2026. OpenCode cambia rápido; si tu versión protesta, mira esa página (y <code>/connect</code> dentro de OpenCode) y adapta los nombres de los campos. El endpoint y el nombre del modelo no cambian.</p>
+<h2>Paso 4 · Crea tu primer proyecto</h2>
+<p>Pega esto en OpenCode, tal cual:</p>
+<pre><code>Construye la web de mi pastelería con animaciones 3D.
+Primero haz un plan. Después escribe el código, ejecuta las pruebas y corrige los errores que salgan.
+Cuando acabes, dime cómo abrirla.
+</code></pre>
+<p>Cambia "pastelería" por tu negocio. Con un solo prompt de este tipo OpenCode puede planificar, programar, probar y corregir.</p>
+<h2>Si algo falla</h2>
+<ul>
+<li>Error 401 o "unauthorized": la clave está mal copiada o la variable no está cargada en esa terminal.</li>
+<li>Error 429: has pasado el límite por minuto. Espera un poco y repite.</li>
+<li>OpenCode no encuentra el modelo: revisa que el nombre sea <code>nvidia/nemotron-3-ultra-550b-a55b</code>, sin espacios.</li>
+</ul>
+<hr />
+<p>¿Quieres esto montado en tu negocio (tu web, tus automatizaciones, tu sistema)? En <strong>Clipeya AI Lab</strong> lo dejamos funcionando por ti. Si quieres que te lo montemos, escríbeme o entra en el link de la bio.</p><div class="rg-sigue"><p><b>¿Te ha servido?</b>Sígueme: cada semana enseño a montar con IA algo que le quita faena a tu negocio.</p><a href="https://www.instagram.com/gerardleon.ai/">Seguir a @gerardleon.ai</a></div></main><script>document.querySelectorAll("pre").forEach(p=>{const b=document.createElement("button");b.className="cp";b.textContent="Copiar";b.onclick=()=>{navigator.clipboard.writeText(p.innerText.replace(/^Copiar/,"").replace(/Copiar$/,"").trim());b.textContent="Copiado";setTimeout(()=>b.textContent="Copiar",1500)};p.prepend(b)})</script></body></html>
