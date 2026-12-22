@@ -1,0 +1,12 @@
+Ahora anima el cambio de color. No toques la colocación ni los textos.
+
+Al pulsar una miniatura, todo esto pasa a la vez, en 1,5 segundos:
+1. El mundo nuevo se abre en círculo desde la miniatura que he pulsado hasta tapar la pantalla. Usa clip-path y una curva suave al empezar y al acabar. Dentro del círculo van el fondo nuevo, su botella y sus elementos: la botella del color nuevo aparece con él. El menú, los textos y las miniaturas van siempre por encima.
+2. La botella da una vuelta entera, 360 grados, usando las 34 imágenes. La vieja y la nueva giran a la vez, en el mismo sitio y con el mismo ángulo, para que parezca una sola.
+3. Los elementos del color viejo salen hacia fuera y los del nuevo entran desde el centro, pasándose un poco de su sitio y volviendo.
+4. La palabra nueva entra desde un lado, delante de la botella y en blanco casi opaco, para que se lea. Al final se desvanece y queda solo la transparente de detrás.
+5. El nombre y la frase salen hacia arriba y entran los nuevos desde abajo, recortados por su caja.
+
+También se cambia con las flechas del teclado y arrastrando el dedo: a la izquierda, el color siguiente; a la derecha, el anterior. En esos casos el círculo sale de la miniatura del color nuevo. Mientras dura un cambio, no empieza otro. Si la persona tiene activado «reducir movimiento», cambia sin animar.
+
+Mueve solo transform, opacity y clip-path, con un único requestAnimationFrame. Pasa por los cuatro colores seguidos y haz una captura a mitad de un cambio: la botella, el menú y los textos se tienen que seguir viendo. Comprueba que no hay errores en la consola.

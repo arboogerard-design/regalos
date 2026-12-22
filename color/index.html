@@ -1,0 +1,76 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>COLOR · una web que cambia con tu producto</title><meta name="description" content="Tres prompts, el código y las imágenes para montar una web de producto con cuatro colores."><link rel="stylesheet" href="_marca/marca.css">
+<style>.rg-demo{aspect-ratio:390/700;max-width:420px}h1{margin-bottom:18px}button.cp{min-height:44px;padding:0 16px}pre{padding-top:64px}a.rg-btn.abre::before{content:"";display:none}:focus-visible{outline:3px solid var(--oro);outline-offset:3px}</style></head><body><main>
+<div class="rg-top"><img src="_marca/avatar.webp" alt="" width="38" height="38"><b>gerardleon.ai</b><span>Regalo</span></div>
+<h1>Una web que cambia <em>con tu producto</em></h1>
+<p>Es la web de la botella del vídeo. Aquí tienes los tres prompts que la montan, el código terminado y las imágenes.</p>
+<div class="rg-demo"><iframe src="demo/index.html" title="Demo de la web con cuatro colores" loading="lazy"></iframe></div>
+<p class="rg-nota">Pulsa las botellas de abajo para cambiar de color. La marca es inventada y el pago no funciona: es una demo.</p>
+<a class="rg-btn" href="web-cuatro-colores.zip" download>Descargar el zip (2.7 MB)</a>
+<a class="rg-btn sec abre" href="demo/index.html" target="_blank" rel="noopener">Abrir la demo entera</a>
+<h2>Antes de empezar</h2>
+<ol><li>Descarga el zip y descomprímelo en el ordenador.</li><li>Crea una carpeta vacía y copia dentro solo <code>img</code> y <code>fuentes</code>.</li><li>Abre esa carpeta con Claude Code. Si usas otra IA que escriba ficheros, también sirve, pero solo lo he probado con Claude.</li><li>Pega los prompts en orden. Espera a que acabe cada uno antes de pasar al siguiente.</li></ol>
+<h2>Prompt 1. La web quieta</h2><p>Monta los cuatro mundos, la botella y los textos.</p><pre><button class="cp" type="button">Copiar</button><code>Hazme una web de producto de una sola pantalla, en un único index.html, con HTML, CSS y JavaScript sin librerías. Usa las imágenes de img/ y las letras de fuentes/ que hay en esta carpeta.
+
+Producto: botella térmica de 750 ml, 34 €. Marca inventada: albora. Pon abajo a la izquierda, en pequeño: «Marca inventada, demo».
+
+Hay cuatro colores. Cada uno es un mundo a pantalla completa con su fondo en degradado, su palabra gigante y sus elementos flotando:
+- Glaciar: fondo #1f7dbb a #083a68, elementos img/hielo_0, 1 y 2.webp. «Para el agua muy fría. Acero de doble pared, 750 ml.»
+- Naranja: fondo #f9b233 a #dd730c, elementos img/limon_0, 1 y 2.webp. «Para el zumo de la mañana. Acero de doble pared, 750 ml.»
+- Menta: fondo #2c8a5b a #0b4630, elementos img/hoja_0, 1 y 2.webp. «Para la infusión de la tarde. Acero de doble pared, 750 ml.»
+- Café: fondo #8a4b2c a #3b1a0e, elementos img/cafe_0, 1 y 2.webp. «Para el primer café. Acero de doble pared, 750 ml.»
+
+La botella está en img/glaciar, img/naranja, img/menta e img/cafe. En cada carpeta hay 34 imágenes con fondo transparente, de 000.webp a 033.webp, de la misma botella girando. Los ángulos no van a pasos iguales: de la 000 a la 012 van de -15 a 15 grados, cada 2,5; de la 013 a la 033 van de 30 a 330, cada 15. Pinta la botella en un canvas de 385 x 880, que es el tamaño de cada imagen. Si el ángulo cae entre dos imágenes, pinta la primera entera y la segunda encima con la opacidad que toque, para que la botella no se quede transparente. Mantén cargadas las cuatro carpetas antes de empezar.
+
+Colocación en ordenador:
+- La botella, un poco a la derecha del centro. Mide el 113 % del alto de la pantalla: el tapón se ve entero y se corta la base. Está inclinada 11 grados, con el tapón hacia la derecha. En reposo gira despacio sobre su eje, entre -11 y 11 grados, usando las imágenes, y sube y baja un poco.
+- Detrás de la botella, la palabra del color en minúsculas, casi del ancho de la pantalla (22vw), en blanco muy transparente.
+- Diez elementos flotando a distintas distancias: los pequeños detrás de la botella, tres muy grandes y desenfocados delante, pegados a los bordes.
+- Arriba, el logo albora, el menú (Botellas, Tapas, Cuidado) y el botón Carrito con un contador.
+- Abajo a la izquierda, el nombre del color, la frase, el precio y el botón «Añadir al carrito».
+- Abajo a la derecha, cuatro miniaturas de la botella, una por color, con el nombre debajo. La activa lleva un borde claro.
+
+Titulares con Bricolage Grotesque Bold y el resto con Instrument Sans. Texto color #fff7ea. Nada de emojis, ni brillos, ni tarjetas de cristal.
+
+De momento, al pulsar una miniatura cambia el mundo sin animación. Cuando termines, ábrela y comprueba que no hay errores en la consola.</code></pre>
+<h2>Prompt 2. El cambio de color</h2><p>El círculo que se abre, la vuelta de la botella y la palabra gigante.</p><pre><button class="cp" type="button">Copiar</button><code>Ahora anima el cambio de color. No toques la colocación ni los textos.
+
+Al pulsar una miniatura, todo esto pasa a la vez, en 1,5 segundos:
+1. El mundo nuevo se abre en círculo desde la miniatura que he pulsado hasta tapar la pantalla. Usa clip-path y una curva suave al empezar y al acabar. Dentro del círculo van el fondo nuevo, su botella y sus elementos: la botella del color nuevo aparece con él. El menú, los textos y las miniaturas van siempre por encima.
+2. La botella da una vuelta entera, 360 grados, usando las 34 imágenes. La vieja y la nueva giran a la vez, en el mismo sitio y con el mismo ángulo, para que parezca una sola.
+3. Los elementos del color viejo salen hacia fuera y los del nuevo entran desde el centro, pasándose un poco de su sitio y volviendo.
+4. La palabra nueva entra desde un lado, delante de la botella y en blanco casi opaco, para que se lea. Al final se desvanece y queda solo la transparente de detrás.
+5. El nombre y la frase salen hacia arriba y entran los nuevos desde abajo, recortados por su caja.
+
+También se cambia con las flechas del teclado y arrastrando el dedo: a la izquierda, el color siguiente; a la derecha, el anterior. En esos casos el círculo sale de la miniatura del color nuevo. Mientras dura un cambio, no empieza otro. Si la persona tiene activado «reducir movimiento», cambia sin animar.
+
+Mueve solo transform, opacity y clip-path, con un único requestAnimationFrame. Pasa por los cuatro colores seguidos y haz una captura a mitad de un cambio: la botella, el menú y los textos se tienen que seguir viendo. Comprueba que no hay errores en la consola.</code></pre>
+<h2>Prompt 3. El carrito y el móvil</h2><p>Aquí es donde más hay que mirar. Pruébala también en tu teléfono.</p><pre><button class="cp" type="button">Copiar</button><code>Faltan el carrito y el móvil.
+
+Carrito: al pulsar «Añadir al carrito» sube el contador y se abre un panel claro (#fff7ea) desde la derecha, de 520 px. Dentro van «Tu carrito», la miniatura del color elegido sobre su fondo, «Botella térmica 750 ml», el color, la cantidad con botones de más y menos, el total y «Finalizar compra». Los botones de más y menos cambian la cantidad, el total y el contador. Si hay varios colores, cada uno va en su línea. Al bajar de 1, la línea se quita, y sin líneas se lee «Tu carrito está vacío». La botella se aparta un poco a la izquierda y el fondo se oscurece. Se cierra con la X y con Escape. «Finalizar compra» no cobra: enseña el texto «Es una demo: no se cobra nada».
+
+Móvil, hasta 900 px de ancho:
+- La botella, en el centro y más pequeña. Los elementos se juntan a su alrededor.
+- El menú desaparece. Se quedan el logo y el carrito.
+- El nombre, la frase, el precio y el botón van debajo, a todo el ancho.
+- Las cuatro miniaturas, en una fila abajo, y debajo «Marca inventada, demo».
+- El carrito ocupa toda la pantalla.
+
+Pruébala a 390 x 844 y a 1440 x 900. En los dos tamaños: cambia los cuatro colores, añade al carrito, sube la cantidad y cierra. No puede haber barra horizontal, ni texto cortado, ni un botón de menos de 44 px. Arregla lo que falle antes de decirme que está.</code></pre>
+<h2>Con tu producto</h2><p>Necesitas una imagen de tu producto por color, con el fondo transparente. Rellena los corchetes y pégalo al final.</p><pre><button class="cp" type="button">Copiar</button><code>Cambia la botella por mi producto. Deja la animación y la colocación como están.
+
+- Marca: [tu marca]
+- Producto y precio: [nombre], [precio]
+- Colores o sabores, con una frase corta cada uno: [los tuyos]
+- Lo que flota alrededor: [tus imágenes, o «nada»]
+
+He dejado en la carpeta una imagen de mi producto por color, con fondo transparente: [nombres de los ficheros]. Solo hay una por color, así que quita las 34 imágenes de giro. En su lugar, al cambiar de color, el producto se encoge un poco, se balancea y vuelve a su sitio.
+
+Saca los colores del fondo de cada producto. Quita «Marca inventada, demo», las medidas y los materiales de la botella. No inventes datos: si te falta algo, pregúntame.</code></pre>
+<h2>Qué no te va a salir igual</h2>
+<p>La IA no escribe dos veces el mismo código: tu web se parecerá, pero no será idéntica. Si quieres exactamente la del vídeo, usa la del zip.</p>
+<p>La botella, la fruta y el hielo están hechos en 3D con Blender. No son fotos. La vuelta completa sale de 34 imágenes por color. Con una sola foto, tu producto se balancea, pero no gira.</p>
+<p>El portátil y el móvil del vídeo son un montaje aparte. No vienen en el zip.</p>
+<div class="rg-sigue"><p><b>¿Te ha servido?</b>En mi perfil hay más prompts como estos.</p><a href="https://www.instagram.com/gerardleon.ai/">Ver @gerardleon.ai</a></div>
+</main><script>
+for(const b of document.querySelectorAll('.cp'))b.onclick=async()=>{const t=b.parentNode.querySelector('code').textContent;try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();document.execCommand('copy');a.remove()}b.textContent='Copiado';setTimeout(()=>b.textContent='Copiar',1600)};
+</script></body></html>

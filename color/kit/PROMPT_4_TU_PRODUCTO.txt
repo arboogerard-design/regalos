@@ -1,0 +1,10 @@
+Cambia la botella por mi producto. Deja la animación y la colocación como están.
+
+- Marca: [tu marca]
+- Producto y precio: [nombre], [precio]
+- Colores o sabores, con una frase corta cada uno: [los tuyos]
+- Lo que flota alrededor: [tus imágenes, o «nada»]
+
+He dejado en la carpeta una imagen de mi producto por color, con fondo transparente: [nombres de los ficheros]. Solo hay una por color, así que quita las 34 imágenes de giro. En su lugar, al cambiar de color, el producto se encoge un poco, se balancea y vuelve a su sitio.
+
+Saca los colores del fondo de cada producto. Quita «Marca inventada, demo», las medidas y los materiales de la botella. No inventes datos: si te falta algo, pregúntame.

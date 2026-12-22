@@ -1,0 +1,10 @@
+WEB CON CUATRO COLORES
+
+1. Abre index.html con el navegador: es la web terminada.
+2. Para hacerla tú desde cero, crea una carpeta vacía y copia dentro solo img y fuentes.
+3. Abre esa carpeta con Claude Code y pega PROMPT_1, luego PROMPT_2 y luego PROMPT_3, esperando a que acabe cada uno.
+4. Para tu producto, pega PROMPT_4 con tus datos.
+
+Las imágenes de la botella, la fruta y el hielo están hechas en 3D con Blender. No son fotos.
+La marca albora es inventada. El botón de pagar no cobra.
+Letras: Bricolage Grotesque e Instrument Sans, las dos con licencia libre SIL Open Font License.

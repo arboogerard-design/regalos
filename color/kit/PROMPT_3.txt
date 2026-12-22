@@ -1,0 +1,12 @@
+Faltan el carrito y el móvil.
+
+Carrito: al pulsar «Añadir al carrito» sube el contador y se abre un panel claro (#fff7ea) desde la derecha, de 520 px. Dentro van «Tu carrito», la miniatura del color elegido sobre su fondo, «Botella térmica 750 ml», el color, la cantidad con botones de más y menos, el total y «Finalizar compra». Los botones de más y menos cambian la cantidad, el total y el contador. Si hay varios colores, cada uno va en su línea. Al bajar de 1, la línea se quita, y sin líneas se lee «Tu carrito está vacío». La botella se aparta un poco a la izquierda y el fondo se oscurece. Se cierra con la X y con Escape. «Finalizar compra» no cobra: enseña el texto «Es una demo: no se cobra nada».
+
+Móvil, hasta 900 px de ancho:
+- La botella, en el centro y más pequeña. Los elementos se juntan a su alrededor.
+- El menú desaparece. Se quedan el logo y el carrito.
+- El nombre, la frase, el precio y el botón van debajo, a todo el ancho.
+- Las cuatro miniaturas, en una fila abajo, y debajo «Marca inventada, demo».
+- El carrito ocupa toda la pantalla.
+
+Pruébala a 390 x 844 y a 1440 x 900. En los dos tamaños: cambia los cuatro colores, añade al carrito, sube la cantidad y cierra. No puede haber barra horizontal, ni texto cortado, ni un botón de menos de 44 px. Arregla lo que falle antes de decirme que está.

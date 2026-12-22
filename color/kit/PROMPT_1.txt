@@ -1,0 +1,23 @@
+Hazme una web de producto de una sola pantalla, en un único index.html, con HTML, CSS y JavaScript sin librerías. Usa las imágenes de img/ y las letras de fuentes/ que hay en esta carpeta.
+
+Producto: botella térmica de 750 ml, 34 €. Marca inventada: albora. Pon abajo a la izquierda, en pequeño: «Marca inventada, demo».
+
+Hay cuatro colores. Cada uno es un mundo a pantalla completa con su fondo en degradado, su palabra gigante y sus elementos flotando:
+- Glaciar: fondo #1f7dbb a #083a68, elementos img/hielo_0, 1 y 2.webp. «Para el agua muy fría. Acero de doble pared, 750 ml.»
+- Naranja: fondo #f9b233 a #dd730c, elementos img/limon_0, 1 y 2.webp. «Para el zumo de la mañana. Acero de doble pared, 750 ml.»
+- Menta: fondo #2c8a5b a #0b4630, elementos img/hoja_0, 1 y 2.webp. «Para la infusión de la tarde. Acero de doble pared, 750 ml.»
+- Café: fondo #8a4b2c a #3b1a0e, elementos img/cafe_0, 1 y 2.webp. «Para el primer café. Acero de doble pared, 750 ml.»
+
+La botella está en img/glaciar, img/naranja, img/menta e img/cafe. En cada carpeta hay 34 imágenes con fondo transparente, de 000.webp a 033.webp, de la misma botella girando. Los ángulos no van a pasos iguales: de la 000 a la 012 van de -15 a 15 grados, cada 2,5; de la 013 a la 033 van de 30 a 330, cada 15. Pinta la botella en un canvas de 385 x 880, que es el tamaño de cada imagen. Si el ángulo cae entre dos imágenes, pinta la primera entera y la segunda encima con la opacidad que toque, para que la botella no se quede transparente. Mantén cargadas las cuatro carpetas antes de empezar.
+
+Colocación en ordenador:
+- La botella, un poco a la derecha del centro. Mide el 113 % del alto de la pantalla: el tapón se ve entero y se corta la base. Está inclinada 11 grados, con el tapón hacia la derecha. En reposo gira despacio sobre su eje, entre -11 y 11 grados, usando las imágenes, y sube y baja un poco.
+- Detrás de la botella, la palabra del color en minúsculas, casi del ancho de la pantalla (22vw), en blanco muy transparente.
+- Diez elementos flotando a distintas distancias: los pequeños detrás de la botella, tres muy grandes y desenfocados delante, pegados a los bordes.
+- Arriba, el logo albora, el menú (Botellas, Tapas, Cuidado) y el botón Carrito con un contador.
+- Abajo a la izquierda, el nombre del color, la frase, el precio y el botón «Añadir al carrito».
+- Abajo a la derecha, cuatro miniaturas de la botella, una por color, con el nombre debajo. La activa lleva un borde claro.
+
+Titulares con Bricolage Grotesque Bold y el resto con Instrument Sans. Texto color #fff7ea. Nada de emojis, ni brillos, ni tarjetas de cristal.
+
+De momento, al pulsar una miniatura cambia el mundo sin animación. Cuando termines, ábrela y comprueba que no hay errores en la consola.
