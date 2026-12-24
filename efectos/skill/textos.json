@@ -1,0 +1,37 @@
+{
+ "cristal": {
+  "numero": 6,
+  "numero_pie": "montajes",
+  "barra": "Recortando",
+  "sonido": "Tu sonido",
+  "pie": "Montado por Claude"
+ },
+ "cartel": [
+  "UN CLIP",
+  "6 MONTAJES",
+  "CERO APPS"
+ ],
+ "nombre": "PIZZA DE BARRIO",
+ "firma": "horno de leña",
+ "neon": "MASA",
+ "lista_titulo": "Montando tu clip",
+ "lista": [
+  "Te separa del fondo",
+  "Pone el texto detrás",
+  "Lee tu sonido",
+  "Ajusta la luz",
+  "Lo saca en vertical"
+ ],
+ "pegatina": [
+  "HOY",
+  "HAY",
+  "MASA",
+  "MADRE"
+ ],
+ "tiempo_titulo": "Claude monta esto",
+ "tiempo_fichero": "clip.mp4",
+ "tiempo_pistas": [
+  "texto",
+  "efecto"
+ ]
+}
