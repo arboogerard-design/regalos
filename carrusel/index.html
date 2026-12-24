@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="noindex" name="robots"/><title>El mensaje que hace tus carruseles · regalo de @gerardleon.ai</title><link as="font" crossorigin="" href="../_marca/fonts/archivo-var.woff2" rel="preload" type="font/woff2"/><link href="../_marca/marca.css?v=3" rel="stylesheet"/><meta content="Rellenas 4 datos de tu negocio, lo pegas en Claude Code y te deja 7 imágenes listas para subir." name="description"/><meta content="website" property="og:type"/><meta content="https://arboogerard-design.github.io/regalos/carrusel/" property="og:url"/><meta content="El mensaje que hace tus carruseles" property="og:title"/><meta content="Rellenas 4 datos de tu negocio, lo pegas en Claude Code y te deja 7 imágenes listas para subir. Regalo de @gerardleon.ai" property="og:description"/><meta content="https://arboogerard-design.github.io/regalos/og/carrusel.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/><meta content="#0C0708" name="theme-color"/><link href="../_marca/avatar.webp" rel="icon" type="image/webp"/></head><body><main><div class="rg-top"><img alt="" src="../_marca/avatar.webp"/><b>@gerardleon.ai</b><span>Regalo · CARRUSEL</span></div><div class="rg-hero"><h1>El mensaje que hace <span class="r">tus carruseles</span></h1><div class="foto"><img alt="Gerard León" src="../_marca/gerard.webp"/></div></div>
+<p>Rellenas 4 datos de tu negocio, lo pegas y te deja 7 imágenes de 1080x1350 en una carpeta, listas para subir a Instagram.</p>
+<h2>Cómo se usa</h2><ol><li>Ten instalados Claude Code, Node.js y Google Chrome.</li><li>Crea una carpeta vacía y abre Claude Code dentro.</li><li>Copia el mensaje, rellena los 4 datos y pégalo.</li><li>Te pedirá permiso para crear ficheros y para lanzar «npx playwright», que es lo que hace las capturas. Léelo y acéptalo si es eso.</li><li>Abre la carpeta <b>carrusel</b> y míralas una a una antes de subirlas.</li></ol>
+<h2>El mensaje</h2><pre><code>Hazme un carrusel de Instagram para mi negocio y devuélvemelo acabado: 7 imágenes PNG de 1080x1350 en la carpeta carrusel/.
+
+MIS 4 DATOS
+1. Qué vendo y en qué zona:
+2. A quién:
+3. Lo que más me preguntan o lo que el cliente hace mal:
+4. Datos reales que puedes usar (precios, plazos, horario):
+Si alguno de los 4 está vacío, pregúntamelos en un solo mensaje y para ahí. Con los 4, haz todo seguido sin preguntar.
+
+PASO 1 · GANCHO
+Escribe 5 ganchos de portada distintos (6 a 9 palabras, hablan de una consecuencia que el cliente ya sufre: dinero, tiempo o un susto). Puntúalos y quédate con uno. Sin "descubre", sin "la magia", sin "¿sabías que?".
+
+PASO 2 · GUION en guion.md
+7 láminas: 1 portada · 2 el problema, concreto · 3, 4 y 5 una cosa útil cada una, que se pueda usar hoy · 6 el resumen que da ganas de guardar · 7 solo "Comenta PALABRA" (una palabra en mayúsculas sacada del tema) y qué recibe.
+Título de 3 a 7 palabras y como mucho 20 palabras más por lámina. Español de España, de tú, como habla una persona. No inventes cifras, precios, reseñas ni casos: solo los datos que te he dado. Lo que ofrezcas en la lámina 7 tiene que ser algo que yo pueda mandar de verdad: apúntalo en guion.md como tarea mía.
+
+PASO 3 · MONTAJE en carrusel.html
+Un solo HTML con 7 &lt;section id="s1"&gt; ... &lt;section id="s7"&gt;, cada una de 1080x1350, y en el CSS: section{display:none} section:target{display:block}.
+Regla de diseño, sin excepciones:
+- Antes de escribir CSS, decide en una línea un estilo que salga de ESTE oficio (sus objetos, sus colores, sus papeles: una etiqueta, un albarán, una señal, una cartilla...). Que no sirva para otro negocio.
+- 2 colores fuertes más blanco o casi negro. Prohibido: fondo crema o beige, teja o terracota, verde salvia, degradados morados, títulos con serifa, emojis, iconos de librería.
+- Letra sin serifa de Google Fonts con carácter (una para títulos, otra para texto). Portada: título de 130 px o más. Resto de títulos 88 px o más. Texto 38 px o más. Margen 80 px.
+- CADA lámina lleva un dibujo grande hecho con HTML, CSS o SVG que explique la idea sin leer: un objeto del oficio, una comparación mal/bien, un tique, un calendario, una conversación, un número enorme. Ocupa al menos la mitad de la lámina. Nada de listas de texto sueltas sobre un fondo liso.
+- Los SVG dibujados a mano, solo con formas sencillas y reconocibles. Si un objeto no te va a salir bien, usa tipografía grande o una pieza de interfaz o de papel, que sí salen bien.
+- La lámina entera llena y equilibrada: sin medio folio vacío, sin nada cortado ni montado encima de otra cosa. Ninguna etiqueta tapa un dibujo.
+- Las comparaciones se tienen que ver sin explicación: lo mal hecho va marcado (roto, gastado, tachado) y lo bueno no.
+- En todas: número 1/7 a 7/7 y barra de avance en el mismo sitio. En 1 a 6, "desliza". El título, siempre a la misma altura (menos en la portada).
+- En la portada nada importante a menos de 120 px de los bordes.
+
+PASO 4 · SACA LOS PNG con Playwright y tu Chrome, uno por lámina (ruta absoluta del HTML):
+npx -y playwright screenshot --channel chrome --viewport-size "1080,1350" --wait-for-timeout 1500 "file:///RUTA/carrusel.html#s1" carrusel/01.png
+Encadena las 7 capturas en una sola orden con &amp;&amp; para no perder tiempo. (Si no hay Chrome: --channel msedge.)
+
+PASO 5 · MÍRALOS Y CORRIGE
+Abre los 7 PNG uno a uno y míralos de verdad. Por cada uno busca: texto cortado o montado, hueco vacío grande, dibujo que no se entiende, letra pequeña, poco contraste, portada que no se entendería en miniatura. Escribe en revision.md lo que has visto en cada lámina, arréglalo, vuelve a sacar los PNG y vuelve a mirarlos. Una ronda de arreglos; una segunda solo si algo sigue cortado o montado. No rehagas lo que ya está bien: ve directo.
+
+Al acabar dime en 5 líneas: gancho elegido, dónde están las imágenes y qué tengo que preparar yo para la lámina 7.</code></pre>
+<h2>Ojo</h2><ul><li>Tarda alrededor de un cuarto de hora. Déjalo trabajar.</li><li>Revisa los datos y los dibujos. En una prueba añadió una línea que nadie le había dado, y lo avisó al final.</li><li>La última lámina ofrece un regalo: tienes que prepararlo y mandarlo tú.</li><li>Si quieres tus colores, dilo en el dato 4. Si no, elige él.</li><li>Claude Code va con plan de pago. Gasta cupo: cada carrusel sale por cerca de 1 dólar a precio de tarifa.</li></ul>
+<div class="rg-sigue"><p><b>¿Te ha servido?</b>Sígueme: cada semana enseño a montar con IA algo que le quita faena a tu negocio.</p><a href="https://www.instagram.com/gerardleon.ai/">Seguir a @gerardleon.ai</a></div></main><script>document.querySelectorAll('pre').forEach(p=>{const b=document.createElement('button');b.className='cp';b.textContent='Copiar';b.onclick=()=>{navigator.clipboard.writeText(p.innerText.replace(/^Copiar/,'').replace(/Copiar$/,'').trim());b.textContent='Copiado';setTimeout(()=>b.textContent='Copiar',1500)};p.appendChild(b)})</script></body></html>
