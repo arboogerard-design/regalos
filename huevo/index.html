@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="noindex" name="robots"/><title>El mensaje que hizo el anuncio de los huevos · regalo de @gerardleon.ai</title><link as="font" crossorigin="" href="../_marca/fonts/archivo-var.woff2" rel="preload" type="font/woff2"/><link href="../_marca/marca.css?v=3" rel="stylesheet"/><meta content="Cinco datos, un guion y un mensaje: Claude Code te hace un anuncio en 3D de tu producto, con voz, música y efectos." name="description"/><meta content="website" property="og:type"/><meta content="https://arboogerard-design.github.io/regalos/huevo/" property="og:url"/><meta content="El mensaje que hizo el anuncio de los huevos" property="og:title"/><meta content="Cinco datos, un guion y un mensaje: Claude Code te hace un anuncio en 3D de tu producto, con voz, música y efectos. Regalo de @gerardleon.ai" property="og:description"/><meta content="https://arboogerard-design.github.io/regalos/og/huevo.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/><meta content="#0C0708" name="theme-color"/><link href="../_marca/avatar.webp" rel="icon" type="image/webp"/></head><body><main><div class="rg-top"><img alt="" src="../_marca/avatar.webp"/><b>@gerardleon.ai</b><span>Regalo · HUEVO</span></div><div class="rg-hero"><h1>Tu anuncio en <span class="r">3D</span></h1><div class="foto"><img alt="Gerard León" src="../_marca/gerard.webp"/></div></div>
+<p>Es el mensaje del vídeo, tal cual. Le das cinco datos y un guion corto, y Claude Code te deja un anuncio de unos 50 segundos con voz, música y efectos. No necesitas editor ni saber animar.</p>
+<p>Las herramientas que usa son gratis. Claude Code no: necesitas un plan de pago.</p>
+<h2>1 · Prepara la carpeta</h2><ol><li>Si no tienes Claude Code, sigue <a href="https://code.claude.com/docs/en/setup">su página oficial</a>. Ten también Node.js, Python, Google Chrome y FFmpeg.</li><li>Crea una carpeta vacía y mete dentro un fichero <b>guion.txt</b> con lo que tiene que decir la voz.</li><li>Abre la terminal en esa carpeta y escribe <b>claude</b>.</li></ol>
+<h2>2 · Escribe tu guion</h2><p>Entre 90 y 110 palabras. Frases muy cortas: cada una es una escena. Este es el mío:</p><pre><code>Tu agenda te engaña. Dice que hoy tienes doce citas. Vienen ocho. ¿Y las otras cuatro? Una se olvida. Otra cancela tarde. Y dos, ni contestan. Cuatro huecos. Y te enteras con la silla vacía. Esto es Docena. Escribe a cada cita el día antes. Si alguien no puede, lo sabe enseguida. Mira quién estaba esperando. Y llena el hueco. Tú, mientras, trabajando. Por la mañana abres el móvil. Doce de doce. Menos huecos. Más tranquilidad. Ah, y este anuncio. Ni cámara, ni actores, ni programa de edición. Docena no existe. Los huevos tampoco. Lo ha hecho Claude entero, con un mensaje. Comenta, y te lo paso.</code></pre>
+<p>Cópiale el esqueleto: el problema en números, qué hace tu producto, cómo cambia el día y qué quieres que hagan.</p>
+<h2>3 · Cambia los cinco datos y pégalo</h2><p>Lo que más cambia el resultado es el dato 3, la idea visual. Busca un objeto que todo el mundo conozca y que se parezca a tu problema: para una agenda con huecos, una huevera.</p><pre><code>Hazme un anuncio animado de mi producto, entero, desde la voz hasta el último fotograma.
+
+MIS 5 DATOS
+1. Producto: Docena, una herramienta que escribe a las citas el día antes y rellena los huecos de la agenda. Es un ejemplo inventado: no pongas clientes, precios ni resultados.
+2. Para quién: peluquerías, clínicas y talleres que trabajan con cita.
+3. La idea visual: una huevera de 12. Cada huevo es una cita. Los que fallan se caen, se van rodando o se rompen. Los que llegan se colocan solos.
+4. Colores: amarillo yema (#FFB700), blanco cáscara, negro y un azul muy vivo (#1F4BFF) de contraste.
+5. El guion, palabra por palabra, está en guion.txt.
+
+PASO 1 · LA VOZ Y LOS TIEMPOS
+- Saca la voz con edge-tts (gratis, voz es-ES-XimenaNeural, un poco más rápida: +6 %) y guarda el segundo exacto de cada palabra. Si hace falta, transcríbela con faster-whisper.
+
+PASO 2 · EL ANUNCIO
+- 1920x1080, 30 fps, lo que dure la voz más un segundo.
+- 3D de verdad con three.js: materiales con brillo y sombra, luz de estudio, profundidad de campo suave. Los huevos son personajes: ojos, peso, rebote, se estiran y se aplastan. Nada de iconos planos ni de tarjetas con texto.
+- Una idea visual por frase, y sale de lo que dice. «Dice doce»: la huevera llena. «Vienen ocho»: cuatro huevos se van, cada uno a su manera (uno se despista, otro se da la vuelta en la puerta, dos se hacen los muertos). «La silla vacía»: una silla vacía. «Ni contestan»: un móvil que vibra solo.
+- La yema es la transición: un huevo se rompe contra la cámara y la pantalla queda amarilla para la escena siguiente. Úsala dos veces como mucho.
+- Las palabras fuertes salen en pantalla enormes, en el momento en que se oyen, y chocan con los objetos (los empujan, los aplastan, se esconden detrás). Letra gruesa y ancha, descargada en local de Google Fonts.
+- La pantalla del móvil enseña mensajes normales, cortos y con horas. Nombres de pila inventados, sin apellidos ni teléfonos.
+- En «Docena no existe», la cámara se aleja y se ve el truco: la malla de alambre de los huevos, el código corriendo al lado y la línea de tiempo. Eso tiene que ser el código real de esta carpeta.
+- Al final, un hueco limpio en el centro durante los últimos 2 segundos: ahí pondré yo la palabra.
+- La cámara nunca está parada. Cortes con la voz. Curvas con golpe y rebote, nada lineal.
+
+PASO 3 · EL SONIDO
+- Música y efectos hechos por ti con código (Python y numpy), a tono y a tiempo con lo que se ve: rodar, romper, vibrar, colocarse. La voz manda siempre. Volumen final de unos -14 LUFS y -1,5 dB de pico.
+
+PASO 4 · CÓMO
+- Una página HTML con una función pinta(t) que dibuje cualquier instante sin depender del anterior. Playwright con el Chrome instalado (channel="chrome", args --use-angle=d3d11 --ignore-gpu-blocklist) y FFmpeg, que ya están. Una sola ventana y los fotogramas directos a FFmpeg, sin guardarlos en disco.
+- Guarda una primera versión completa pronto, aunque sea sencilla, y mejórala después.
+
+PASO 5 · ANTES DE DÁRMELO
+- Saca una hoja con un fotograma cada medio segundo y mírala como si fueras a pagarlo. Si una escena parece una presentación, si dos se parecen o si algo no se entiende sin sonido, rehazla y vuelve a mirar. Hazlo al menos dos veces.
+- Comprueba con ffprobe tamaño, duración y sonido. Déjalo en anuncio.mp4 y dime qué pasa en cada frase.</code></pre>
+<h2>Ideas para el dato 3</h2><ul><li><b>Taller:</b> una caja de herramientas a la que le falta justo la llave que buscas.</li><li><b>Academia:</b> una estantería que se va llenando, o que se queda a medias.</li><li><b>Restaurante:</b> una mesa con las sillas volviéndose a guardar solas.</li><li><b>Tienda online:</b> una caja de cartón que llega abollada, o que no llega.</li></ul>
+<h2>4 · Pide cambios por segundos</h2><p>Míralo con sonido y díselo así: «en el 12 la palabra llega tarde», «la escena del móvil, más cerca». Con eso repite solo ese trozo.</p>
+<h2>Lo que tardó el mío</h2><ul><li>3 horas y 12 minutos trabajando solo, con un mensaje. A precio de tarifa, unos 10 dólares; con el plan, sale de tu cupo.</li><li>La palabra del final la puse yo después, en el hueco que deja.</li></ul>
+<h2>Ojo</h2><ul><li>Cada vez sale distinto. Si una escena te deja frío, dile qué no te gusta y que la rehaga.</li><li>«Docena» no existe. En el tuyo, no dejes que ponga clientes, precios ni resultados que no sean de verdad.</li><li>La foto del portátil de mi vídeo es una imagen hecha con IA. Lo que se ve en la pantalla es el anuncio.</li><li>La voz sale de un servicio de Microsoft que se usa gratis con edge-tts. Para un anuncio de pago, mira antes sus condiciones o graba la tuya.</li><li>Gasta bastante cupo. Si te quedas sin él, sigue cuando se renueve.</li></ul>
+<div class="rg-sigue"><p><b>¿Te ha servido?</b>Sígueme: cada semana enseño a montar con IA algo que le quita faena a tu negocio.</p><a href="https://www.instagram.com/gerardleon.ai/">Seguir a @gerardleon.ai</a></div></main><script>document.querySelectorAll('pre').forEach(p=>{const b=document.createElement('button');b.className='cp';b.textContent='Copiar';b.onclick=()=>{navigator.clipboard.writeText(p.innerText.replace(/^Copiar/,'').replace(/Copiar$/,'').trim());b.textContent='Copiado';setTimeout(()=>b.textContent='Copiar',1500)};p.appendChild(b)})</script></body></html>
