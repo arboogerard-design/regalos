@@ -1,0 +1,28 @@
+Prepárame los 7 reels de esta semana.
+
+MIS 5 DATOS
+1. Mi negocio: [NOMBRE, CIUDAD Y QUÉ VENDES].
+2. A quién le vendo: [CÓMO ES ESA PERSONA Y QUÉ LE CUESTA].
+3. Qué quiero que hagan: [QUE ME ESCRIBAN, QUE RESERVEN, QUE VENGAN].
+4. Mis colores: [DOS O TRES].
+5. Cosas que son verdad y puedes contar: [HORARIO, PLAZOS, CÓMO TRABAJAS].
+
+PASO 1 · LOS TEMAS
+Busca en internet qué pregunta la gente sobre mi negocio. Elige 7 temas distintos, uno por día, y dime de dónde sale cada uno. Nada de «feliz lunes». Cada tema resuelve una duda, cuenta un error que se comete o enseña un truco.
+
+PASO 2 · LOS GUIONES
+Para cada uno: una primera frase de menos de 8 palabras que dé ganas de quedarse, 3 frases que cumplan lo que promete la primera y una última que pida UNA cosa. Escribe como habla una persona del barrio. No inventes precios, premios, opiniones ni datos: si no está en mis 5 datos ni en la búsqueda, no lo pongas. Guárdalos en guiones.md con su texto para la publicación.
+
+PASO 3 · LOS VÍDEOS
+- 7 vídeos verticales de 1080x1920, de 10 a 14 segundos, a 30 fotogramas.
+- Voz con edge-tts (es gratis; la voz es-ES-ElviraNeural), con las palabras saliendo en pantalla justo cuando se oyen.
+- Cada vídeo es una idea visual distinta, dibujada con código: canvas o WebGL. Que se entienda sin sonido. Nada de tarjetas con texto ni de plantillas repetidas con otro color.
+- Lo importante, entre el 12 % y el 72 % de alto. Letra grande. El primer fotograma ya tiene la frase puesta.
+- Música suave hecha por ti con código, muy por debajo de la voz.
+- Una página HTML con una función que dibuje cualquier instante, Playwright para sacar los fotogramas y FFmpeg para montar. Una sola ventana de navegador y los fotogramas directos a FFmpeg.
+
+PASO 4 · ANTES DE DÁRMELOS
+- Saca una hoja de fotogramas de cada uno y mírala. Si dos se parecen, cambia uno. Si algo no se lee, arréglalo.
+- Comprueba con ffprobe tamaño, duración y sonido.
+- Déjalos en la carpeta semana como 1_lunes.mp4 … 7_domingo.mp4, y haz semana.jpg con las 7 portadas en fila.
+- No publiques nada. Los reviso y los subo yo.

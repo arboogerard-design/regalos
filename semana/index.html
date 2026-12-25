@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="noindex" name="robots"/><title>Semana: el mensaje para sacar tus 7 reels con Claude Code · regalo de @gerardleon.ai</title><link as="font" crossorigin="" href="../_marca/fonts/archivo-var.woff2" rel="preload" type="font/woff2"/><link href="../_marca/marca.css?v=3" rel="stylesheet"/><meta content="El mensaje exacto del vídeo, con huecos para tu negocio: siete reels con guion, voz, música y texto para publicar." name="description"/><meta content="website" property="og:type"/><meta content="https://arboogerard-design.github.io/regalos/semana/" property="og:url"/><meta content="Semana: el mensaje para sacar tus 7 reels con Claude Code" property="og:title"/><meta content="El mensaje exacto del vídeo, con huecos para tu negocio: siete reels con guion, voz, música y texto para publicar. Regalo de @gerardleon.ai" property="og:description"/><meta content="https://arboogerard-design.github.io/regalos/og/semana.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/><meta content="#0C0708" name="theme-color"/><link href="../_marca/avatar.webp" rel="icon" type="image/webp"/></head><body><main><div class="rg-top"><img alt="" src="../_marca/avatar.webp"/><b>@gerardleon.ai</b><span>Regalo · SEMANA</span></div><div class="rg-hero"><h1>Siete reels <span class="r">con un mensaje</span></h1><div class="foto"><img alt="Gerard León" src="../_marca/gerard.webp"/></div></div>
+<p>Este es el mensaje del vídeo. Lo pegas en Claude Code, rellenas cinco datos de tu negocio y te deja en una carpeta los siete reels de la semana: guion, voz, música y texto para publicar.</p>
+<h2>Lo que medí</h2><p>Lo probé una vez, con una floristería inventada y en una carpeta vacía.</p><ul><li><b>Lo que salió:</b> siete vídeos verticales de 1080x1920, de 12 a 14 segundos, los siete distintos.</li><li><b>Lo que tardó:</b> 82 minutos y 36 segundos, sin tocar nada.</li><li><b>Lo que costó:</b> 5,72 $ a precio de API, con Opus 5.6. Si pagas un plan mensual, va dentro del plan, pero gasta una buena parte del límite.</li><li><b>De dónde sacó los temas:</b> dos páginas por cada uno, catorce en total. Las deja apuntadas.</li></ul>
+<h2>Qué necesitas</h2><ul><li>Un ordenador y Claude Code. Entra en el plan de 20 $ al mes. La prueba no la hice con ese plan: es una faena larga y puede que se pare a mitad. Si pasa, espera a que se renueve el límite y escribe «sigue por donde ibas».</li><li>Cuatro programas gratuitos: Python, FFmpeg, Playwright y edge-tts. No hace falta que sepas instalarlos, lo hace él en el paso 1.</li><li>Hora y media sin apagar el ordenador.</li></ul>
+<h2>1 · Prepara el ordenador</h2><p>Solo la primera vez. Crea una carpeta nueva, llámala <code>reels</code>, abre Claude Code dentro y pega esto:</p><pre><code>Quiero que me hagas vídeos en este ordenador. Hacen falta cuatro programas gratuitos: Python, FFmpeg, Playwright con Chromium y edge-tts.
+
+Mira cuáles tengo ya. De los que falten, dime en una frase para qué sirve cada uno y pídeme permiso antes de instalarlo.
+
+Cuando estén todos, haz un vídeo de prueba de 3 segundos con voz y dime en qué carpeta está.</code></pre><p>Si te pide permiso para algo que no entiendes, dile que no y pregúntale qué es.</p>
+<h2>2 · Rellena los huecos y pégalo</h2><p>Cambia solo lo que va entre corchetes. En el punto 5 pon únicamente cosas que sean verdad: es de donde saca lo que cuenta de ti.</p><pre><code>Prepárame los 7 reels de esta semana.
+
+MIS 5 DATOS
+1. Mi negocio: [NOMBRE, CIUDAD Y QUÉ VENDES].
+2. A quién le vendo: [CÓMO ES ESA PERSONA Y QUÉ LE CUESTA].
+3. Qué quiero que hagan: [QUE ME ESCRIBAN, QUE RESERVEN, QUE VENGAN].
+4. Mis colores: [DOS O TRES].
+5. Cosas que son verdad y puedes contar: [HORARIO, PLAZOS, CÓMO TRABAJAS].
+
+PASO 1 · LOS TEMAS
+Busca en internet qué pregunta la gente sobre mi negocio. Elige 7 temas distintos, uno por día, y dime de dónde sale cada uno. Nada de «feliz lunes». Cada tema resuelve una duda, cuenta un error que se comete o enseña un truco.
+
+PASO 2 · LOS GUIONES
+Para cada uno: una primera frase de menos de 8 palabras que dé ganas de quedarse, 3 frases que cumplan lo que promete la primera y una última que pida UNA cosa. Escribe como habla una persona del barrio. No inventes precios, premios, opiniones ni datos: si no está en mis 5 datos ni en la búsqueda, no lo pongas. Guárdalos en guiones.md con su texto para la publicación.
+
+PASO 3 · LOS VÍDEOS
+- 7 vídeos verticales de 1080x1920, de 10 a 14 segundos, a 30 fotogramas.
+- Voz con edge-tts (es gratis; la voz es-ES-ElviraNeural), con las palabras saliendo en pantalla justo cuando se oyen.
+- Cada vídeo es una idea visual distinta, dibujada con código: canvas o WebGL. Que se entienda sin sonido. Nada de tarjetas con texto ni de plantillas repetidas con otro color.
+- Lo importante, entre el 12 % y el 72 % de alto. Letra grande. El primer fotograma ya tiene la frase puesta.
+- Música suave hecha por ti con código, muy por debajo de la voz.
+- Una página HTML con una función que dibuje cualquier instante, Playwright para sacar los fotogramas y FFmpeg para montar. Una sola ventana de navegador y los fotogramas directos a FFmpeg.
+
+PASO 4 · ANTES DE DÁRMELOS
+- Saca una hoja de fotogramas de cada uno y mírala. Si dos se parecen, cambia uno. Si algo no se lee, arréglalo.
+- Comprueba con ffprobe tamaño, duración y sonido.
+- Déjalos en la carpeta semana como 1_lunes.mp4 … 7_domingo.mp4, y haz semana.jpg con las 7 portadas en fila.
+- No publiques nada. Los reviso y los subo yo.</code></pre><p>Mientras trabaja te irá pidiendo permiso para buscar en internet, guardar archivos y usar la terminal.</p>
+<h2>3 · Míralos antes de subirlos</h2><p>Encontrarás la carpeta <code>semana</code> con los siete vídeos, <code>guiones.md</code> con los textos y las páginas de donde sale cada tema, y <code>semana.jpg</code> con las siete portadas.</p><ul><li>Ponlos con sonido, uno a uno.</li><li>Si el tema toca salud, animales o dinero, abre la página de donde sale y comprueba el dato. En la prueba leyó los extractos del buscador, no las páginas enteras.</li><li>Cambia lo que no suene a ti:</li></ul><pre><code>En el vídeo del [DÍA], cambia «[LO QUE DICE]» por «[COMO LO DIRÍAS TÚ]». Vuelve a hacer la voz y las palabras que salen en pantalla. No toques los otros seis.</code></pre>
+<h2>Qué no hace</h2><p>No publica nada ni entra en tu Instagram. Los subes tú cuando te gusten. Y si Instagram te pregunta si el vídeo está hecho con IA, márcalo.</p>
+<p>Probado el 25 de diciembre de 2026 en Windows, con Claude Code y Opus 5.6. El paso 1 lo he añadido para quien empieza de cero y no entró en la prueba. Con tu negocio saldrán otros temas, otro tiempo y otro coste.</p><div class="rg-sigue"><p><b>¿Te ha servido?</b>Sígueme: cada semana enseño a montar con IA algo que le quita faena a tu negocio.</p><a href="https://www.instagram.com/gerardleon.ai/">Seguir a @gerardleon.ai</a></div></main><script>document.querySelectorAll('pre').forEach(p=>{const b=document.createElement('button');b.className='cp';b.textContent='Copiar';b.onclick=()=>{navigator.clipboard.writeText(p.innerText.replace(/^Copiar/,'').replace(/Copiar$/,'').trim());b.textContent='Copiado';setTimeout(()=>b.textContent='Copiar',1500)};p.appendChild(b)})</script></body></html>
