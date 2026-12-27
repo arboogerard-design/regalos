@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Tu web en cinco pasos · Gerard León</title>
+<style>*{box-sizing:border-box;margin:0;padding:0}body{background:#0a0809;color:#fff;font:17px/1.5 system-ui,sans-serif;padding:28px 20px 56px;max-width:560px;margin:0 auto}
+h1{font-size:34px;line-height:1.05;letter-spacing:-.03em}p{color:#ffffffc4}.s{margin:12px 0 22px}
+button{width:100%;height:56px;border:0;border-radius:6px;background:#ffd21f;color:#0a0809;font:700 18px system-ui;cursor:pointer}
+ol{list-style:none;margin:28px 0}li{display:flex;gap:16px;padding:16px 0;border-top:1px solid #ffffff2e}li b{color:#ffd21f;font-size:30px;line-height:1;min-width:22px}h2{font-size:19px;margin-bottom:2px}h3{margin:28px 0 10px;font-size:21px}
+pre{white-space:pre-wrap;font:14.5px/1.5 ui-monospace,Consolas,monospace;background:#17131a;border:1px solid #ffffff24;border-radius:8px;padding:16px;margin:12px 0;user-select:all}</style></head><body>
+<h1>Tu web, por partes</h1>
+<p class="s">Copia el mensaje, pégalo en Claude, rellena las dos líneas de tu negocio y envíalo.</p>
+<button onclick="copia(this)">Copiar el mensaje</button>
+<ol><li><b>1</b><div><h2>El arte primero</h2><p>Una imagen de cine por bloque, antes de una sola línea de código.</p></div></li><li><b>2</b><div><h2>Una escena por bloque</h2><p>Un solo gesto al bajar en cada una. Si todo se mueve, no se ve nada.</p></div></li><li><b>3</b><div><h2>El texto encima, corto</h2><p>Titular de 6 palabras o menos. Sin tapar lo importante.</p></div></li><li><b>4</b><div><h2>En un móvil de verdad</h2><p>A 390×664, no en la ventana del ordenador.</p></div></li><li><b>5</b><div><h2>Sin tirones</h2><p>Se miden, y la escena siguiente se pinta antes de llegar.</p></div></li></ol>
+<h3>El mensaje</h3>
+<pre id="m">Quiero una web para mi negocio. No la hagas entera de una vez: vamos por pasos y paras al final de cada uno hasta que yo diga «sigue».
+
+Mi negocio: [qué vendes, a quién y en qué ciudad]
+Lo que quiero que haga quien entra: [una sola cosa: llamar, reservar o comprar]
+
+Paso 1 · El arte. Divide la web en 5 o 6 bloques. Para cada uno describe UNA imagen de cine (qué se ve, luz, color, encuadre en horizontal y en vertical) lista para pedirla a un generador de imágenes. No escribas código todavía.
+Paso 2 · Una escena por bloque. Cada bloque ocupa la pantalla y tiene un solo gesto al bajar. Ninguno repite el gesto del anterior.
+Paso 3 · El texto encima, corto: un titular de 6 palabras o menos y una frase. Sin tapar lo importante de la imagen.
+Paso 4 · Móvil de verdad. Revísala a 390×664 (y también a 1366×650 y 844×390): nada cortado, nada montado, nada de scroll lateral. Enséñame capturas.
+Paso 5 · Tirones. Mide el tiempo de cada fotograma al bajar y prepara la imagen de la escena siguiente antes de llegar a ella. Dime las cifras antes y después.
+
+Empieza solo por el paso 1.</pre>
+<button onclick="copia(this)">Copiar el mensaje</button>
+<h3>Qué te va a contestar</h3>
+<p>Lo probé con una panadería de ejemplo, inventada: devolvió 6 bloques, cada uno con su imagen descrita en horizontal y en vertical, y paró ahí a esperar el «sigue». Las imágenes las tienes que generar tú con la herramienta que uses.</p>
+<script>function copia(b){const t=document.getElementById('m').textContent;const ok=()=>{b.textContent='Copiado. Pégalo en Claude';setTimeout(()=>b.textContent='Copiar el mensaje',2500)};
+if(navigator.clipboard&&isSecureContext)navigator.clipboard.writeText(t).then(ok,viejo);else viejo();function viejo(){const r=document.createRange();r.selectNodeContents(document.getElementById('m'));const s=getSelection();s.removeAllRanges();s.addRange(r);if(document.execCommand('copy'))ok()}}</script>
+</body></html>
