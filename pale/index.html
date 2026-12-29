@@ -1,0 +1,22 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta content="website" property="og:type"/><meta content="https://arboogerard-design.github.io/regalos/pale/" property="og:url"/><meta content="Tus albaranes en una tabla" property="og:title"/><meta content="El mensaje para pasar una caja de albaranes a una tabla y cazar repetidos." property="og:description"/><meta content="https://arboogerard-design.github.io/regalos/og/pale.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/><meta name="robots" content="noindex"><title>PALE · Tus albaranes en una tabla</title>
+<style>body{margin:0;background:#0b0d12;color:#eef0f5;font:17px/1.5 system-ui,sans-serif;padding:22px;max-width:620px;margin:auto}h1{font-size:30px;line-height:1.1}h1 em{color:#FFD21F;font-style:normal}h2{font-size:20px;margin-top:30px}pre{white-space:pre-wrap;background:#151922;border:1px solid #ffffff22;border-radius:14px;padding:14px;font-size:15px}button{width:100%;padding:15px;border:0;border-radius:12px;background:#FFD21F;color:#111;font-weight:800;font-size:17px}label{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #ffffff1c}input{width:22px;height:22px;flex:none}small{color:#9aa2b2}a{color:#FFD21F;overflow-wrap:anywhere}</style>
+<small>@gerardleon.ai · Regalo · PALE</small><h1>Tus albaranes en <em>una tabla</em></h1>
+<p>Una foto por papel, todas en la misma carpeta. Abre Claude Code en esa carpeta, cambia lo que va entre corchetes y pega esto:</p>
+<pre id="p1">En esta carpeta hay fotos de [12] albaranes de mis proveedores. Se llaman de [albaran_01.jpg] a [albaran_12.jpg]. Léelos todos.
+
+1. Hazme una tabla: foto, proveedor, número, fecha y total.
+2. Dime si alguno está repetido.
+3. Suma tú las líneas de cada uno y dime si algún total no cuadra.
+4. Dame el total por proveedor, sin contar repetidos y con las sumas bien hechas.
+
+Si algo no se lee, dilo. No lo inventes.</pre><button data-c="p1">Copiar</button>
+<p>Cuando te conteste:</p>
+<p>1. Abre tú el repetido y el que no cuadra, y compáralos con el papel.</p>
+<p>2. Mira que los nombres de los proveedores estén bien escritos.</p>
+<p>3. Guarda la tabla donde lleves las cuentas.</p>
+<h2>Cómo salió en la prueba (12 albaranes inventados)</h2>
+<p>· 49 segundos. Número, fecha y total, bien en los 12.</p>
+<p>· Encontró el repetido y el que ponía 10 € de más.</p>
+<p>· Escribió «Limpieza Norte» donde ponía «Limpiezas Norte», las tres veces. Repasa los nombres.</p>
+<p>· La primera vez no le dije cómo se llamaban las fotos y no pudo leer ninguna. Por eso van los nombres en el mensaje.</p>
+<p>Eran imágenes limpias, sin arrugas ni sombras. Con fotos peores puede fallar.</p><script>document.querySelectorAll('button').forEach(b=>b.onclick=()=>{const t=document.getElementById(b.dataset.c);const s=getSelection(),g=document.createRange();g.selectNodeContents(t);s.removeAllRanges();s.addRange(g);(navigator.clipboard?navigator.clipboard.writeText(t.textContent):Promise.reject()).catch(()=>document.execCommand('copy'));b.textContent='Copiado'})</script>
