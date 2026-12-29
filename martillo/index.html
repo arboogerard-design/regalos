@@ -1,0 +1,37 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta content="website" property="og:type"/><meta content="https://arboogerard-design.github.io/regalos/martillo/" property="og:url"/><meta content="7 herramientas de IA y su primera orden" property="og:title"/><meta content="La lista con su enlace y la primera orden de cada una." property="og:description"/><meta content="https://arboogerard-design.github.io/regalos/og/martillo.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/><meta name="robots" content="noindex"><title>MARTILLO · 7 herramientas de IA y su primera orden</title>
+<style>body{margin:0;background:#0b0d12;color:#eef0f5;font:17px/1.5 system-ui,sans-serif;padding:22px;max-width:620px;margin:auto}h1{font-size:30px;line-height:1.1}h1 em{color:#FFD21F;font-style:normal}h2{font-size:20px;margin-top:30px}pre{white-space:pre-wrap;background:#151922;border:1px solid #ffffff22;border-radius:14px;padding:14px;font-size:15px}button{width:100%;padding:15px;border:0;border-radius:12px;background:#FFD21F;color:#111;font-weight:800;font-size:17px}label{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #ffffff1c}input{width:22px;height:22px;flex:none}small{color:#9aa2b2}a{color:#FFD21F;overflow-wrap:anywhere}</style>
+<small>@gerardleon.ai · Regalo · MARTILLO</small><h1>Siete herramientas, <em>una por problema</em></h1>
+<p>No las instales todas. Busca tu problema y empieza por esa.</p>
+<h2>1. CLAUDE CODE · le explicas lo que quieres y lo construye</h2>
+<p><a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">https://claude.com/product/claude-code</a></p>
+<p>Primera orden:</p>
+<pre id="p1">Quiero una página sencilla para mi negocio. Antes de hacer nada, hazme las cinco preguntas que necesites. No inventes ningún dato: lo que falte, déjalo marcado.</pre><button data-c="p1">Copiar</button>
+<h2>2. CODEX · para el código repetitivo</h2>
+<p><a href="https://openai.com/codex/" target="_blank" rel="noopener">https://openai.com/codex/</a></p>
+<p>Primera orden:</p>
+<pre id="p2">Lee esta carpeta y dime en cinco líneas qué hace cada fichero. No cambies nada todavía.</pre><button data-c="p2">Copiar</button>
+<h2>3. NANO BANANA · mejora la foto de tu producto</h2>
+<p><a href="https://gemini.google/overview/image-generation/" target="_blank" rel="noopener">https://gemini.google/overview/image-generation/</a></p>
+<p>Sube la foto y pega esto:</p>
+<pre id="p3">Pon este producto sobre una mesa limpia, con luz de ventana. No cambies el producto: ni la forma, ni el color, ni las letras.</pre><button data-c="p3">Copiar</button>
+<p>Compara con la foto original antes de publicarla. Si el producto ha cambiado, no vale.</p>
+<h2>4. VEO · el plano que no puedes grabar</h2>
+<p><a href="https://gemini.google/overview/video-generation/" target="_blank" rel="noopener">https://gemini.google/overview/video-generation/</a></p>
+<p>Primera orden:</p>
+<pre id="p4">Un plano de unos segundos: lluvia cayendo en un cristal, de noche, con luces de coches desenfocadas detrás. Cámara quieta. Sin personas y sin letras.</pre><button data-c="p4">Copiar</button>
+<h2>5. MUSE · para que te lleve la contraria</h2>
+<p>Es la de Meta: <a href="https://www.meta.ai" target="_blank" rel="noopener">https://www.meta.ai</a></p>
+<p>Primera orden:</p>
+<pre id="p5">Este es mi plan: [pégalo]. No me des la razón. Dime los tres fallos más graves y qué harías tú en cada uno.</pre><button data-c="p5">Copiar</button>
+<p>No le pases datos de clientes.</p>
+<h2>6. WHISPER · convierte audios en texto</h2>
+<p><a href="https://github.com/openai/whisper" target="_blank" rel="noopener">https://github.com/openai/whisper</a></p>
+<p>En la carpeta del audio:</p>
+<pre id="p6">whisper audio.mp3 --language Spanish --model small</pre><button data-c="p6">Copiar</button>
+<p>Si no sabes instalarlo, pídeselo a Claude Code: «Instálame Whisper y pasa este audio a texto».</p>
+<h2>7. DEMUCS · separa la voz de la música</h2>
+<p><a href="https://github.com/facebookresearch/demucs" target="_blank" rel="noopener">https://github.com/facebookresearch/demucs</a></p>
+<p>En la carpeta de la canción:</p>
+<pre id="p7">demucs --two-stems=vocals cancion.mp3</pre><button data-c="p7">Copiar</button>
+<p>Te deja dos archivos: la voz y todo lo demás.</p>
+<p>Whisper y Demucs funcionan en tu ordenador. En las otras, mira el plan y los límites en su web antes de pagar: cambian a menudo.</p><script>document.querySelectorAll('button').forEach(b=>b.onclick=()=>{const t=document.getElementById(b.dataset.c);const s=getSelection(),g=document.createRange();g.selectNodeContents(t);s.removeAllRanges();s.addRange(g);(navigator.clipboard?navigator.clipboard.writeText(t.textContent):Promise.reject()).catch(()=>document.execCommand('copy'));b.textContent='Copiado'})</script>

@@ -1,0 +1,21 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta content="website" property="og:type"/><meta content="https://arboogerard-design.github.io/regalos/fichero/" property="og:url"/><meta content="Tu libreta de clientes en una pantalla" property="og:title"/><meta content="El mensaje entero para saber quién te debe y cuánto." property="og:description"/><meta content="https://arboogerard-design.github.io/regalos/og/fichero.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/><meta name="robots" content="noindex"><title>FICHERO · Tu libreta de clientes en una pantalla</title>
+<style>body{margin:0;background:#0b0d12;color:#eef0f5;font:17px/1.5 system-ui,sans-serif;padding:22px;max-width:620px;margin:auto}h1{font-size:30px;line-height:1.1}h1 em{color:#FFD21F;font-style:normal}h2{font-size:20px;margin-top:30px}pre{white-space:pre-wrap;background:#151922;border:1px solid #ffffff22;border-radius:14px;padding:14px;font-size:15px}button{width:100%;padding:15px;border:0;border-radius:12px;background:#FFD21F;color:#111;font-weight:800;font-size:17px}label{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #ffffff1c}input{width:22px;height:22px;flex:none}small{color:#9aa2b2}a{color:#FFD21F;overflow-wrap:anywhere}</style>
+<small>@gerardleon.ai · Regalo · FICHERO</small><h1>Tu libreta, <em>en una pantalla</em></h1>
+<p>Abre Claude, sube la foto de la hoja de tu libreta y pega este mensaje debajo.</p>
+<pre id="p1">Te paso la foto de mi libreta de clientes. Conviértela en una pantalla para el móvil que pueda usar cada día.
+
+1. COPIA cada cliente, lo que se le hizo, el importe y si ha pagado. Lo que no se lea bien, dímelo. No inventes nada.
+2. ARRIBA, EN GRANDE: cuánto me deben en total y cuántos clientes son.
+3. LA LISTA: primero los que deben, de más a menos. Un botón para ver «Todos», «Me deben» o «Pagados».
+4. QUE FUNCIONE: al tocar «Cobrado», el cliente pasa a pagado y el total baja solo. Y un botón para apuntar un cliente nuevo. Que se guarde aunque cierre la página.
+5. CÓMO SE VE: 390 de ancho, letra de 17 o más, dos colores fuertes, números enormes. Nada de fondo crema, letras con remates ni emojis.
+
+Antes de dármela, comprueba que la suma cuadra con la libreta.
+
+Devuélveme solo el HTML completo, en un único archivo.</pre><button data-c="p1">Copiar</button>
+<p>Te devuelve un código largo. Guárdalo en un fichero que acabe en .html y ábrelo en el navegador.</p>
+<p>Antes de enseñárselo a nadie:</p>
+<p>1. Suma tú lo que te deben y compáralo con el número de arriba.</p>
+<p>2. Se guarda solo en ese móvil y en ese navegador. Si borras los datos del navegador, se pierde. No tires la libreta.</p>
+<p>3. Son datos de tus clientes: tapa teléfonos, direcciones y apellidos en la foto. Para esto basta el nombre de pila.</p>
+<h2>Cómo salió en la prueba</h2><p>Con una hoja inventada de seis clientes tardó 50 segundos. Copió los seis, sumó 321 € de tres que debían y, al tocar «Cobrado» en el de 180 €, bajó a 141 €. Al cerrar y abrir seguía igual.</p><script>document.querySelectorAll('button').forEach(b=>b.onclick=()=>{const t=document.getElementById(b.dataset.c);const s=getSelection(),g=document.createRange();g.selectNodeContents(t);s.removeAllRanges();s.addRange(g);(navigator.clipboard?navigator.clipboard.writeText(t.textContent):Promise.reject()).catch(()=>document.execCommand('copy'));b.textContent='Copiado'})</script>
